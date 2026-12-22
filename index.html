@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amani Voice — Integrated GBV Support Platform</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root { --teal:#0d9488; --blue:#0369a1; --purple:#7c3aed; --dark:#0f172a; --bg:#f8fafc; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:'Inter',system-ui,sans-serif; background:var(--bg); color:var(--dark); }
+nav { background:rgba(255,255,255,0.95); backdrop-filter:blur(12px); border-bottom:1px solid #e2e8f0; padding:16px 0; position:sticky; top:0; z-index:100; }
+.nav-inner { max-width:1200px; margin:0 auto; padding:0 24px; display:flex; justify-content:space-between; align-items:center; }
+.logo { font-weight:800; color:var(--teal); text-decoration:none; font-size:1.35rem; }
+.nav-links a { margin-left:24px; color:var(--dark); text-decoration:none; font-weight:500; }
+.hero { background:linear-gradient(135deg,#0f766e 0%,#0369a1 50%,#7c3aed 100%); color:white; padding:130px 20px 110px; text-align:center; }
+.hero h1 { font-size:clamp(2.8rem,6.5vw,4.4rem); font-weight:800; margin:0 0 20px; letter-spacing:-0.03em; line-height:1.05; }
+.hero p { font-size:1.25rem; max-width:720px; margin:0 auto 40px; opacity:0.95; }
+.btn { display:inline-block; background:white; color:#0f766e; padding:16px 36px; border-radius:50px; text-decoration:none; font-weight:600; margin:8px; }
+.btn-outline { background:transparent; color:white; border:2px solid white; }
+.container { max-width:1200px; margin:0 auto; padding:70px 24px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:28px; }
+.card { background:white; padding:36px; border-radius:20px; box-shadow:0 10px 40px rgba(0,0,0,0.07); transition:transform 0.3s; }
+.card:hover { transform:translateY(-6px); }
+.card h3 { margin-top:0; }
+.card.teal h3 { color:var(--teal); }
+.card.blue h3 { color:var(--blue); }
+.card.purple h3 { color:var(--purple); }
+footer { background:#0f172a; color:#94a3b8; text-align:center; padding:50px 20px; }
+footer a { color:#5eead4; }
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="logo">Amani Voice</a>
+    <div class="nav-links">
+      <a href="/vault">Evidence Vault</a>
+      <a href="/matcher">Safe-House</a>
+      <a href="/qa">Hotline QA</a>
+    </div>
+  </div>
+</nav>
+<div class="hero">
+  <h1>Safety. Dignity.<br>Evidence Integrity.</h1>
+  <p>Integrated platform for voice panic, encrypted evidence, safe-house matching, and Swahili hotline quality assurance across Kenya and East Africa.</p>
+  <a href="/vault" class="btn">Evidence Vault</a>
+  <a href="/matcher" class="btn btn-outline">Find Safe-House</a>
+</div>
+<div class="container">
+  <div class="grid">
+    <div class="card teal">
+      <h3>Voice Panic & Evidence Vault</h3>
+      <p>Secure voice capture with cryptographic hashing. Evidence integrity is preserved and routed to police gender desks and legal aid without exposing raw data.</p>
+      <a href="/vault" class="btn">Open Vault</a>
+    </div>
+    <div class="card blue">
+      <h3>Safe-House Matcher</h3>
+      <p>Matches survivors to available shelters based on location, language preference, and current capacity. Built for NGOs and county gender departments.</p>
+      <a href="/matcher" class="btn">Match Shelter</a>
+    </div>
+    <div class="card purple">
+      <h3>Swahili Hotline QA</h3>
+      <p>Automated scoring of hotline responses in Swahili to help counties and partners improve service quality and consistency.</p>
+      <a href="/qa" class="btn">View QA</a>
+    </div>
+  </div>
+</div>
+<footer>
+  <p>Privacy-first tools for GBV response in Kenya and East Africa.</p>
+  <p><a href="https://github.com/5gori/amani-voice-gbv-platform">Star on GitHub</a></p>
+</footer>
+</body>
+</html>
