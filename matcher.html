@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Safe-House Matcher — Amani Voice</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body { margin:0; font-family:'Inter',system-ui,sans-serif; background:#f8fafc; }
+nav { background:white; border-bottom:1px solid #e2e8f0; padding:16px 0; }
+.nav-inner { max-width:700px; margin:0 auto; padding:0 24px; }
+.logo { font-weight:800; color:#0369a1; text-decoration:none; }
+.container { max-width:640px; margin:40px auto; background:white; padding:40px; border-radius:20px; box-shadow:0 20px 50px rgba(0,0,0,0.08); }
+h1 { color:#0369a1; margin-top:0; }
+.form-group { margin:18px 0; }
+label { display:block; font-weight:500; margin-bottom:6px; }
+select, input { width:100%; padding:12px; border:1.5px solid #e2e8f0; border-radius:10px; }
+button { width:100%; background:#0369a1; color:white; border:none; padding:14px; border-radius:12px; font-weight:600; cursor:pointer; }
+.match { background:#f0f9ff; padding:16px; border-radius:12px; margin-top:12px; }
+</style>
+</head>
+<body>
+<nav><div class="nav-inner"><a href="/" class="logo">Amani Voice</a></div></nav>
+<div class="container">
+  <h1>Safe-House Matcher</h1>
+  <p>Find available shelters based on location and language preference.</p>
+  <form id="form">
+    <div class="form-group"><label>Preferred County</label>
+      <select><option>Nairobi</option><option>Mombasa</option><option>Kisumu</option><option>Nakuru</option></select>
+    </div>
+    <div class="form-group"><label>Preferred Language</label>
+      <select><option>Swahili</option><option>English</option><option>Luo</option></select>
+    </div>
+    <button type="submit">Find Matching Shelters</button>
+  </form>
+  <div id="results"></div>
+  <p style="margin-top:24px;"><a href="/" style="color:#0369a1;">← Back</a></p>
+</div>
+<script>
+document.getElementById('form').onsubmit = function(e) {
+  e.preventDefault();
+  document.getElementById('results').innerHTML = `
+    <div class="match"><strong>Nairobi Safe Haven</strong><br>Available beds: 4 | Languages: Swahili, English<br>Match Score: 92</div>
+    <div class="match"><strong>Kisumu Lakeside Support</strong><br>Available beds: 5 | Languages: Swahili, Luo, English<br>Match Score: 78</div>
+  `;
+};
+</script>
+</body>
+</html>
